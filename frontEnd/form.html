@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+   <style>
+    .form{
+        display:flex;
+        flex-direction:column;
+        background-color:green;
+    }
+    select{
+        width:80px;
+    }
+    .label{
+        display:flex;
+        justify-content:start;
+        align-items:center;
+        column-gap:70px;
+        margin-bottom:10px;
+
+    }
+    .input{
+        width:200px;
+        height:25px;
+        background-color:gray;
+        border-radius:10px;
+        border:none;
+    }
+    .input1{
+        margin-left:40px;
+
+    }
+    .input2{
+        margin-left:15px;
+    }
+   </style>
+</head>
+
+<body>
+    <!-- <form class=form method="POST">
+  <label for="fname">Firstname</label>
+  <input id="fname" type="text" placeholder="type your first name" name="firstname" >
+  <label for="lname">Lastname</label>
+  <input id="lname" type="text" placeholder="type your last name" name="lastname">
+  <label for="email">Email</label>
+  <input id="email" type="email" name="email">
+  <label for="password">Password</label>
+  <input id="password" type="password" name="password">
+  <label for="dbirth">Date of Birth</label>
+  <input id="dbirth" type="date" name="birth">
+  <label for="time">time of submission</label>
+  <input id="time" type="time" name="time">
+  <label for="school">your favorite school</label>
+  <input id="school" type="radio" name="radio">lasu
+  <input id="school" type="radio" name="radio">unilag
+  <input id="school" type="radio" name="radio">funaab
+  <input id="school" type="radio" name="radio">OAU
+
+  <label for="interest"> your interest</label>
+  <input id="interest" type="checkbox" name="interest">agriculture
+  <input id="interest" type="checkbox" name="interest">nursing
+  <input id="interest" type="checkbox" name="interest">teaching
+  <input id="interest" type="checkbox" name="interest">computer science
+<label for="number">Phone Number</label>
+<input id="number" type="number">
+<label>Country</label>
+<select>
+<option>.....</option>
+<option>Nigeria</option>
+<option>Senegal</option>
+<option>Ghana</option>
+<option>spain</option>
+</select>
+  <button type="submit">Submit</button>
+   -->
+
+ </form>
+<h2>HTML FORM</h2>
+
+
+ <form method="POST">
+    <div class="label">
+        <label for="fname">First Name:</label>
+        <input class="input input1 " id="fname"   type=text>
+    </div>
+    <div class="label">
+        <label for="fname">Last Name:</label>
+        <input class="input input1" id="fname" type=text>
+    </div>
+    <div class="label">
+        <label for="fname">Date Of Birth:</label>
+        <input class="input input2" class="input1" id="fname" type=text>
+    </div>
+    <div class="label">
+        <label for="fname">Enmail Id:</label>
+        <input class="input input1" id="fname" type=text>
+    </div>
+    <div class="label">
+        <label for="fname">Mobile Number:</label>
+        <input class="input" id="fname" type=text>
+    </div>
+<div>
+    <input type="submit">
+    <input type="reset">
+</div>
+ </form>
+</body>
+</html>
